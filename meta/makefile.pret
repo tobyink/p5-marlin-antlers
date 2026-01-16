@@ -8,7 +8,8 @@
 	:runtime-requirement    [ :on "Class::Method::Modifiers"^^:CpanId ];
 	:runtime-requirement    [ :on "Exporter::Tiny"^^:CpanId ];
 	:runtime-requirement    [ :on "Import::Into"^^:CpanId ];
-	:runtime-requirement    [ :on "Marlin 0.012001"^^:CpanId ];
+	:runtime-requirement    [ :on "Marlin 0.016000"^^:CpanId ];
+	:runtime-requirement    [ :on "namespace::autoclean"^^:CpanId ];
 	:runtime-requirement    [ :on "Role::Tiny"^^:CpanId ];
 	:runtime-requirement    [ :on "Types::Common"^^:CpanId ];
 	:test-requirement       [ :on "Test2::V0"^^:CpanId ];
