@@ -7,7 +7,7 @@ use warnings;
 package Marlin::Antlers;
 
 our $AUTHORITY = 'cpan:TOBYINK';
-our $VERSION   = '0.002000';
+our $VERSION   = '0.002001';
 
 use B::Hooks::AtRuntime qw( at_runtime after_runtime );
 use Class::Method::Modifiers qw( install_modifier );
