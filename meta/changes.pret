@@ -5,7 +5,20 @@
 	label   "Initial release".
 
 `Marlin-Antlers 0.002000 cpan:TOBYINK`
-	issued  2026-01-16.
+	issued  2026-01-16;
+	changeset [
+		item "Work with newer versions of Marlin."^^Update;
+	].
 
 `Marlin-Antlers 0.002001 cpan:TOBYINK`
-	issued  2026-01-17.
+	issued  2026-01-17;
+	changeset [
+		item "Small documentation improvements."^^Documentation;
+	].
+
+`Marlin-Antlers 0.003000 cpan:TOBYINK`
+	issued  2026-01-19;
+	changeset [
+		item "Work with newer versions of Marlin."^^Update;
+		item "Added custom versions of `signature_for` and `signature`."^^Change;
+	].

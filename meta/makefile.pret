@@ -8,15 +8,16 @@
 	:runtime-requirement    [ :on "Class::Method::Modifiers"^^:CpanId ];
 	:runtime-requirement    [ :on "Exporter::Tiny"^^:CpanId ];
 	:runtime-requirement    [ :on "Import::Into"^^:CpanId ];
-	:runtime-requirement    [ :on "Marlin 0.016000"^^:CpanId ];
-	:runtime-requirement    [ :on "namespace::autoclean"^^:CpanId ];
+	:runtime-requirement    [ :on "Marlin 0.020000"^^:CpanId ];
+	:runtime-requirement    [ :on "namespace::autoclean 0.16"^^:CpanId ];
 	:runtime-requirement    [ :on "Role::Tiny"^^:CpanId ];
-	:runtime-requirement    [ :on "Types::Common"^^:CpanId ];
+	:runtime-requirement    [ :on "Types::Common 2.010001"^^:CpanId ];
 	:test-requirement       [ :on "Test2::V0"^^:CpanId ];
 	:test-requirement       [ :on "Test2::Tools::Spec"^^:CpanId ];
 	:test-requirement       [ :on "Test2::Require::AuthorTesting"^^:CpanId ];
 	:test-requirement       [ :on "Test2::Require::Module"^^:CpanId ];
 	:test-requirement       [ :on "Test2::Plugin::BailOnFail"^^:CpanId ];
+	:test-recommendation    [ :on "Marlin::X::Clone"^^:CpanId ];
 	:develop-recommendation [ :on "Dist::Inkt 0.001"^^:CpanId ];
 	.
 
