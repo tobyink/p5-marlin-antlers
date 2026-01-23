@@ -4,7 +4,7 @@
 
 `Marlin-Antlers`
 	:runtime-requirement    [ :on "perl 5.020000"^^:CpanId ];
-	:runtime-requirement    [ :on "B::Hooks::AtRuntime"^^:CpanId ];
+	:runtime-requirement    [ :on "B::Hooks::AtRuntime::OnlyCoreDependencies"^^:CpanId ];
 	:runtime-requirement    [ :on "Class::Method::Modifiers"^^:CpanId ];
 	:runtime-requirement    [ :on "Exporter::Tiny"^^:CpanId ];
 	:runtime-requirement    [ :on "Import::Into"^^:CpanId ];

@@ -22,3 +22,9 @@
 		item "Work with newer versions of Marlin."^^Update;
 		item "Added custom versions of `signature_for` and `signature`."^^Change;
 	].
+
+`Marlin-Antlers 0.003001 cpan:TOBYINK`
+	issued  2026-01-23;
+	changeset [
+		item "use B::Hooks::AtRuntime::OnlyCoreDependencies."^^Packaging;
+	].
